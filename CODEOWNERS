@@ -1,0 +1,19 @@
+# CODEOWNERS
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Global owners — all files
+* @dennis3d19
+
+# Terraform module core
+*.tf @dennis3d19
+
+# CI/CD
+.github/ @dennis3d19
+
+# Documentation
+docs/ @dennis3d19
+*.md @dennis3d19
+
+# Security-sensitive files
+SECURITY.md @dennis3d19
+.pre-commit-config.yaml @dennis3d19

@@ -1,0 +1,11 @@
+---
+# checkov configuration
+# https://www.checkov.io/2.Basics/CLI%20Command%20Reference.html
+
+compact: true
+quiet: true
+framework:
+  - terraform
+skip-check:
+  # Vault namespace is optional (Enterprise-only), allow null default
+  - CKV2_GH_1

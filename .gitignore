@@ -1,0 +1,68 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfplan
+*.tfstate
+*.tfstate.backup
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+crash.log
+crash.*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env
+*.egg
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# pre-commit
+.pre-commit-cache/
+
+# detect-secrets
+.secrets.baseline
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor
+.idea/
+.vscode/
+*.iml
+.editorconfig
+
+# Logs
+*.log
+
+# Checkov
+.checkov.baseline
+
+# tflint
+.tflint.hcl.lock
+
+# Artifacts
+*.zip
+*.tar.gz
+*.tgz
