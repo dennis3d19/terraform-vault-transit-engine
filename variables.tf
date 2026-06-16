@@ -47,14 +47,14 @@ variable "keys" {
     Supports the following attributes per key:
 
     - type                   (string)  Key type. Default: "aes256-gcm96".
-    - deletion_allowed        (bool)    Allow key deletion. Default: false.
-    - exportable              (bool)    Allow key material export. Default: false.
-    - allow_plaintext_backup  (bool)    Allow plaintext backup. Default: false.
-    - min_decryption_version  (number)  Minimum key version for decryption. Default: 1.
-    - min_encryption_version  (number)  Minimum key version for encryption (0 = latest). Default: 0.
-    - auto_rotate_period      (number)  Automatic rotation period in seconds (0 = disabled). Default: 0.
-    - convergent_encryption   (bool)    Enable convergent encryption (requires derived=true). Default: false.
-    - derived                 (bool)    Derive unique keys per context (required for convergent). Default: false.
+    - deletion_allowed       (bool)    Allow key deletion. Default: false.
+    - exportable             (bool)    Allow key material export. Default: false.
+    - allow_plaintext_backup (bool)    Allow plaintext backup. Default: false.
+    - min_decryption_version (number)  Minimum key version for decryption. Default: 1.
+    - min_encryption_version (number)  Minimum key version for encryption (0 = latest). Default: 0.
+    - auto_rotate_period     (number)  Automatic rotation period in seconds (0 = disabled). Default: 0.
+    - convergent_encryption  (bool)    Enable convergent encryption (requires derived=true). Default: false.
+    - derived                (bool)    Derive unique keys per context (required for convergent). Default: false.
 
     Supported key types:
       aes256-gcm96, aes128-gcm96, chacha20-poly1305,
